@@ -24,8 +24,13 @@ class GeminiUnavailable(Exception):
     """Raised when Gemini is not configured or every attempt failed."""
 
 
+def _api_key() -> str:
+    # Dashboards make it easy to paste a key with spaces, newlines or quotes.
+    return settings.gemini_api_key.strip().strip("\"'").strip()
+
+
 def gemini_enabled() -> bool:
-    return bool(settings.gemini_api_key.strip())
+    return bool(_api_key())
 
 
 async def generate(
@@ -66,7 +71,7 @@ async def generate(
                 try:
                     resp = await client.post(
                         API_URL.format(model=model),
-                        params={"key": settings.gemini_api_key},
+                        headers={"x-goog-api-key": _api_key()},
                         json=body,
                         timeout=timeout,
                     )
@@ -81,6 +86,13 @@ async def generate(
                     break
                 last_error = f"{model}: HTTP {resp.status_code}"
                 logger.warning("Gemini call failed: %s %s", last_error, resp.text[:300])
+                if resp.status_code in {400, 401, 403}:
+                    # Key/config problems are the same for every model — stop and surface Google's reason.
+                    try:
+                        reason = resp.json().get("error", {}).get("message", "")
+                    except ValueError:
+                        reason = resp.text[:200]
+                    raise GeminiUnavailable(f"Gemini rejected the request ({resp.status_code}): {reason[:200]}")
                 if resp.status_code not in RETRYABLE:
                     break
                 if attempt == 0:
