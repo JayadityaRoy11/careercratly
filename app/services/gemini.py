@@ -33,6 +33,22 @@ def gemini_enabled() -> bool:
     return bool(_api_key())
 
 
+# Flips to True (for the process lifetime) once Google says this server's region is unsupported.
+_use_proxy = False
+
+
+async def _post(client: httpx.AsyncClient, model: str, body: dict[str, Any], timeout: float) -> httpx.Response:
+    global _use_proxy
+    headers = {"x-goog-api-key": _api_key()}
+    if not _use_proxy:
+        resp = await client.post(API_URL.format(model=model), headers=headers, json=body, timeout=timeout)
+        if not (resp.status_code == 400 and "location is not supported" in resp.text and settings.gemini_proxy_url):
+            return resp
+        logger.warning("Gemini blocked this server's region; switching to relay %s", settings.gemini_proxy_url)
+        _use_proxy = True
+    return await client.post(settings.gemini_proxy_url, params={"model": model}, headers=headers, json=body, timeout=timeout)
+
+
 async def generate(
     *,
     system: str,
@@ -69,12 +85,7 @@ async def generate(
             timeout = settings.gemini_timeout_seconds if model == settings.gemini_fallback_model else FAST_TIMEOUT
             for attempt in range(2):
                 try:
-                    resp = await client.post(
-                        API_URL.format(model=model),
-                        headers={"x-goog-api-key": _api_key()},
-                        json=body,
-                        timeout=timeout,
-                    )
+                    resp = await _post(client, model, body, timeout)
                 except httpx.HTTPError as exc:
                     last_error = f"{model}: {exc.__class__.__name__}"
                     break  # timeouts: move to the next model instead of waiting again

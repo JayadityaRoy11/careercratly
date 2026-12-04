@@ -68,6 +68,8 @@ class Settings(BaseSettings):
     gemini_model: str = "gemini-3.5-flash-lite"
     gemini_fallback_model: str = "gemini-3.5-flash"
     gemini_timeout_seconds: float = 45.0
+    # Relay used automatically when Google rejects the server's region (see api/gemini.ts).
+    gemini_proxy_url: str = "https://careercraftly-rosy.vercel.app/api/gemini"
 
     @property
     def is_development(self) -> bool:
