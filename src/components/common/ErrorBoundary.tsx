@@ -43,7 +43,7 @@ export class ErrorBoundary extends Component<Props, State> {
               <p className="text-sm text-muted mt-1">Reload the page or return home.</p>
             </div>
             {this.state.error ? (
-              <div className="bg-black/40 text-muted p-3 rounded-xl text-xs font-mono text-left max-h-32 overflow-y-auto">
+              <div className="bg-ink/5 text-muted p-3 rounded-xl text-xs font-mono text-left max-h-32 overflow-y-auto">
                 {this.state.error.toString()}
               </div>
             ) : null}
@@ -51,7 +51,7 @@ export class ErrorBoundary extends Component<Props, State> {
               <button
                 type="button"
                 onClick={this.handleReload}
-                className="flex-1 py-2.5 px-4 bg-white/10 hover:bg-white/15 font-medium text-xs rounded-xl cursor-pointer inline-flex items-center justify-center gap-1.5"
+                className="flex-1 py-2.5 px-4 bg-ink/10 hover:bg-ink/15 font-medium text-xs rounded-xl cursor-pointer inline-flex items-center justify-center gap-1.5"
               >
                 <RefreshCw className="w-3.5 h-3.5" /> Reload
               </button>

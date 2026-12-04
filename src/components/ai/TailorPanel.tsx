@@ -67,7 +67,7 @@ export function TailorPanel({
         {busy && !result ? (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="mt-6 space-y-3">
             {[0, 1, 2].map((i) => (
-              <div key={i} className="h-16 rounded-2xl bg-white/5 animate-pulse" />
+              <div key={i} className="h-16 rounded-2xl bg-ink/5 animate-pulse" />
             ))}
           </motion.div>
         ) : null}
@@ -88,7 +88,7 @@ export function TailorPanel({
                   <Copy className="size-3" aria-hidden /> Copy
                 </button>
               </div>
-              <p className="mt-2 rounded-2xl bg-white/5 p-4 text-sm">{result.summary_rewrite}</p>
+              <p className="mt-2 rounded-2xl bg-ink/5 p-4 text-sm">{result.summary_rewrite}</p>
             </div>
           ) : null}
 
@@ -121,7 +121,7 @@ export function TailorPanel({
 
           <div className="grid gap-4 md:grid-cols-2">
             {result.keywords_to_add?.length ? (
-              <div className="rounded-2xl bg-white/5 p-4">
+              <div className="rounded-2xl bg-ink/5 p-4">
                 <p className="text-xs uppercase tracking-wider text-muted">Keywords to add (honestly)</p>
                 <ul className="mt-2 space-y-2 text-sm">
                   {result.keywords_to_add.map((k) => (
@@ -134,7 +134,7 @@ export function TailorPanel({
               </div>
             ) : null}
             {result.section_changes?.length ? (
-              <div className="rounded-2xl bg-white/5 p-4">
+              <div className="rounded-2xl bg-ink/5 p-4">
                 <p className="text-xs uppercase tracking-wider text-muted">Section edits</p>
                 <ul className="mt-2 space-y-2 text-sm">
                   {result.section_changes.map((s, i) => (

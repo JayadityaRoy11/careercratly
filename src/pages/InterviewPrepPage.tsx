@@ -40,7 +40,7 @@ export function InterviewPrepPage() {
         Paste or upload a job description and Gemini builds the questions a recruiter would ask — technical, resume deep-dives, behavioural and HR. Type your answer, get scored, and see a model answer.
       </p>
 
-      <div className="mt-8 inline-flex rounded-full bg-white/5 p-1 border border-border" role="tablist" aria-label="Question source">
+      <div className="mt-8 inline-flex rounded-full bg-ink/5 p-1 border border-border" role="tablist" aria-label="Question source">
         {(
           [
             { id: 'jd', label: 'From a job description (AI)' },
@@ -202,7 +202,7 @@ function JDPractice() {
                   }}
                   className={cn(
                     'w-full text-left rounded-2xl px-3 py-2 text-sm cursor-pointer transition',
-                    i === index ? 'bg-primary/15 text-foreground' : 'text-muted hover:bg-white/5',
+                    i === index ? 'bg-primary/15 text-foreground' : 'text-muted hover:bg-ink/5',
                   )}
                 >
                   <span className="flex items-center justify-between gap-2">
@@ -294,7 +294,7 @@ function AIResult({ result }: { result: AIEvaluation }) {
       {result.improved_answer ? (
         <div className="mt-6">
           <p className="text-xs uppercase tracking-wider text-muted">Model answer</p>
-          <p className="mt-2 rounded-2xl bg-white/5 p-4 text-sm leading-relaxed">{result.improved_answer}</p>
+          <p className="mt-2 rounded-2xl bg-ink/5 p-4 text-sm leading-relaxed">{result.improved_answer}</p>
         </div>
       ) : null}
       {result.follow_up_question ? (
@@ -477,7 +477,7 @@ function Bar({ label, value }: { label: string; value: number }) {
         <span>{label}</span>
         <span className="text-primary">{value}%</span>
       </div>
-      <div className="h-2 rounded-full bg-white/10 mt-1 overflow-hidden">
+      <div className="h-2 rounded-full bg-ink/10 mt-1 overflow-hidden">
         <motion.div className="h-full bg-gradient-to-r from-primary to-secondary" initial={{ width: 0 }} animate={{ width: `${value}%` }} transition={{ duration: 0.8 }} />
       </div>
     </div>

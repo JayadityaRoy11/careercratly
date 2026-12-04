@@ -5,27 +5,30 @@
   --font-display: "Syne", "Hind", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "IBM Plex Sans", "IBM Plex Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
 
-  --color-bg: #07080d;
-  --color-bg-elevated: #10131c;
-  --color-surface: #151924;
-  --color-foreground: #eef2ff;
-  --color-muted: #8b93ab;
-  --color-primary: #6ee7ff;
-  --color-secondary: #8b7cff;
-  --color-accent: #c084fc;
-  --color-border: rgba(148, 163, 184, 0.18);
-  --color-success: #34d399;
-  --color-warning: #fbbf24;
-  --color-danger: #f87171;
+  /* Light, professional palette — slate neutrals + a confident blue.
+     All text/background pairs meet WCAG AA contrast. */
+  --color-bg: #f5f7fb;
+  --color-bg-elevated: #ffffff;
+  --color-surface: #ffffff;
+  --color-foreground: #0f172a;
+  --color-muted: #526077;
+  --color-ink: #0f172a;
+  --color-primary: #2563eb;
+  --color-secondary: #6d4fe0;
+  --color-accent: #9333ea;
+  --color-border: rgba(15, 23, 42, 0.12);
+  --color-success: #047857;
+  --color-warning: #b45309;
+  --color-danger: #c62828;
 
   --radius-sm: 0.5rem;
   --radius-md: 0.9rem;
   --radius-lg: 1.4rem;
-  --shadow-glow: 0 0 40px rgba(110, 231, 255, 0.12);
+  --shadow-glow: 0 8px 30px rgba(37, 99, 235, 0.1);
 }
 
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   --duration-fast: 180ms;
   --duration-med: 320ms;
 }
@@ -60,7 +63,7 @@ h3,
 }
 
 ::selection {
-  background: rgba(110, 231, 255, 0.25);
+  background: rgba(37, 99, 235, 0.18);
 }
 
 :focus-visible {
@@ -70,15 +73,30 @@ h3,
 
 .grid-overlay {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 
 .glass {
-  background: rgba(12, 16, 26, 0.72);
+  background: rgba(255, 255, 255, 0.86);
   backdrop-filter: blur(18px);
-  border: 1px solid rgba(148, 163, 184, 0.16);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* Form fields sit on white cards; give them a soft tinted fill for clarity. */
+input:not([type='file']):not([type='checkbox']):not([type='radio']).bg-bg,
+textarea.bg-bg,
+select.bg-bg {
+  background-color: #f8fafc;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #8391a7;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -140,7 +140,7 @@ export function LandingPage() {
           <div className="rounded-2xl border border-border bg-bg p-4 text-sm">
             <p className="text-muted">Question</p>
             <p className="mt-2">Explain how a RAG pipeline works end to end.</p>
-            <div className="mt-4 h-10 rounded-full bg-white/5 overflow-hidden">
+            <div className="mt-4 h-10 rounded-full bg-ink/5 overflow-hidden">
               <div className="h-full w-2/3 bg-primary/40" />
             </div>
           </div>

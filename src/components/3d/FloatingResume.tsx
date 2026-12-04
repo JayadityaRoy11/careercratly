@@ -14,7 +14,7 @@ export function FloatingResume() {
   return (
     <mesh ref={ref} rotation={[0.2, 0.4, 0.05]}>
       <boxGeometry args={[1.1, 1.45, 0.04]} />
-      <meshStandardMaterial color="#151924" metalness={0.2} roughness={0.4} />
+      <meshStandardMaterial color="#ffffff" metalness={0.2} roughness={0.4} />
     </mesh>
   )
 }

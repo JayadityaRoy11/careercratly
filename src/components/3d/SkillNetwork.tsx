@@ -12,12 +12,12 @@ export function SkillNetwork() {
   })
   return (
     <group ref={ref}>
-      <Line points={[[-1, 0, 0], [1, 0.4, 0], [0.2, -0.8, 0.4]]} color="#8b7cff" />
-      <Line points={[[-0.6, 0.7, 0], [0.8, -0.3, 0.2]]} color="#6ee7ff" />
+      <Line points={[[-1, 0, 0], [1, 0.4, 0], [0.2, -0.8, 0.4]]} color="#6d4fe0" />
+      <Line points={[[-0.6, 0.7, 0], [0.8, -0.3, 0.2]]} color="#2563eb" />
       {[[-1, 0, 0], [1, 0.4, 0], [0.2, -0.8, 0.4], [-0.6, 0.7, 0]].map((p) => (
         <mesh key={p.join(',')} position={p as [number, number, number]}>
           <sphereGeometry args={[0.07, 12, 12]} />
-          <meshStandardMaterial color="#6ee7ff" emissive="#0891b2" emissiveIntensity={0.8} />
+          <meshStandardMaterial color="#2563eb" emissive="#1d4ed8" emissiveIntensity={0.4} />
         </mesh>
       ))}
     </group>

@@ -35,9 +35,9 @@ export function CareerCore({ motionScale = 1 }: { motionScale?: number }) {
       <mesh>
         <icosahedronGeometry args={[0.58, motionScale < 0.4 ? 0 : 1]} />
         <meshStandardMaterial
-          color="#8b7cff"
-          emissive="#4c1d95"
-          emissiveIntensity={1.1}
+          color="#4f46e5"
+          emissive="#312e81"
+          emissiveIntensity={0.35}
           metalness={0.4}
           roughness={0.25}
           wireframe
@@ -45,19 +45,19 @@ export function CareerCore({ motionScale = 1 }: { motionScale?: number }) {
       </mesh>
       <mesh>
         <sphereGeometry args={[0.28, 24, 24]} />
-        <meshStandardMaterial color="#6ee7ff" emissive="#22d3ee" emissiveIntensity={1.4} />
+        <meshStandardMaterial color="#2563eb" emissive="#1d4ed8" emissiveIntensity={0.5} />
       </mesh>
       {lines.map((pts, i) => (
-        <Line key={i} points={pts} color="#6ee7ff" lineWidth={1} transparent opacity={0.45} />
+        <Line key={i} points={pts} color="#2563eb" lineWidth={1.2} transparent opacity={0.5} />
       ))}
       {NODES.map((node) => (
         <group key={node.label} position={node.pos}>
           <mesh>
             <sphereGeometry args={[0.09, 16, 16]} />
-            <meshStandardMaterial color="#c084fc" emissive="#7c3aed" emissiveIntensity={0.9} />
+            <meshStandardMaterial color="#7c3aed" emissive="#5b21b6" emissiveIntensity={0.35} />
           </mesh>
           <Html center distanceFactor={8} style={{ pointerEvents: 'none' }}>
-            <div className="text-[10px] tracking-widest text-white/90 whitespace-nowrap">{node.label}</div>
+            <div className="text-[10px] tracking-widest text-ink/75 font-semibold whitespace-nowrap">{node.label}</div>
           </Html>
         </group>
       ))}

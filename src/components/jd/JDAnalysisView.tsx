@@ -49,7 +49,7 @@ export function JDAnalysisView({ analysis }: { analysis: JDAnalysis }) {
         <div>
           <p className="text-xs uppercase tracking-[0.25em] text-primary">Matched against</p>
           <h2 className="font-display text-2xl sm:text-3xl mt-1">{analysis.job_title}</h2>
-          <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-white/5 border border-border px-3 py-1 text-sm">
+          <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-ink/5 border border-border px-3 py-1 text-sm">
             <Sparkles className="size-4 text-primary" aria-hidden /> {analysis.match_band.label}
           </p>
           <p className="mt-3 text-muted">{analysis.match_band.advice}</p>
@@ -79,7 +79,7 @@ export function JDAnalysisView({ analysis }: { analysis: JDAnalysis }) {
                       <span className="text-foreground">{pts}</span> / {weight}
                     </span>
                   </div>
-                  <div className="h-2 rounded-full bg-white/10 mt-1 overflow-hidden">
+                  <div className="h-2 rounded-full bg-ink/10 mt-1 overflow-hidden">
                     <motion.div
                       className="h-full rounded-full bg-gradient-to-r from-primary to-secondary"
                       initial={{ width: 0 }}
@@ -113,7 +113,7 @@ export function JDAnalysisView({ analysis }: { analysis: JDAnalysis }) {
               </li>
             ))}
           </ul>
-          <div className="mt-5 rounded-2xl bg-white/5 p-3 text-sm flex gap-3">
+          <div className="mt-5 rounded-2xl bg-ink/5 p-3 text-sm flex gap-3">
             <GraduationCap className="size-5 text-primary shrink-0" aria-hidden />
             <div>
               {analysis.requirements.years_required !== null ? (
@@ -139,7 +139,7 @@ export function JDAnalysisView({ analysis }: { analysis: JDAnalysis }) {
             <h3 className="font-display text-lg">Skills & keywords from the JD</h3>
             <p className="text-xs text-muted mt-1">ATS tools match exact words. Add missing ones only if you truly have them.</p>
           </div>
-          <div className="flex gap-1 rounded-full bg-white/5 p-1 text-xs" role="tablist" aria-label="Filter keywords">
+          <div className="flex gap-1 rounded-full bg-ink/5 p-1 text-xs" role="tablist" aria-label="Filter keywords">
             {(['all', 'missing', 'matched'] as const).map((f) => (
               <button
                 key={f}
@@ -248,7 +248,7 @@ export function JDAnalysisView({ analysis }: { analysis: JDAnalysis }) {
         <h3 className="font-display text-lg">Section-by-section</h3>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {analysis.intelligence.section_reviews.map((s) => (
-            <div key={s.name} className="rounded-2xl bg-white/5 p-4">
+            <div key={s.name} className="rounded-2xl bg-ink/5 p-4">
               <div className="flex items-center justify-between">
                 <p className="capitalize font-medium">{s.name}</p>
                 {s.status === 'present' ? (
@@ -298,7 +298,7 @@ export function Chip({ children, tone }: { children: React.ReactNode; tone: 'ok'
     ok: 'bg-success/10 text-success border-success/30',
     warn: 'bg-warning/10 text-warning border-warning/30',
     bad: 'bg-danger/10 text-danger border-danger/30',
-    neutral: 'bg-white/5 text-muted border-border',
+    neutral: 'bg-ink/5 text-muted border-border',
   }
   return <span className={cn('inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs capitalize', tones[tone])}>{children}</span>
 }

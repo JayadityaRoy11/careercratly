@@ -227,7 +227,7 @@ export function JobPortalPage() {
               type="button"
               onClick={() => setSource(value)}
               className={`rounded-full px-4 py-2 text-sm min-h-11 cursor-pointer ${
-                source === value ? 'bg-primary text-bg' : 'bg-white/5'
+                source === value ? 'bg-primary text-bg' : 'bg-ink/5'
               }`}
             >
               {label}
@@ -267,9 +267,9 @@ export function JobPortalPage() {
           <LoadingState title={phase || 'Searching...'} />
           {[0, 1, 2].map((i) => (
             <div key={i} className="glass rounded-2xl p-5 animate-pulse">
-              <div className="h-5 w-1/3 rounded bg-white/10" />
-              <div className="h-3 w-2/3 rounded bg-white/10 mt-3" />
-              <div className="h-16 rounded bg-white/5 mt-4" />
+              <div className="h-5 w-1/3 rounded bg-ink/10" />
+              <div className="h-3 w-2/3 rounded bg-ink/10 mt-3" />
+              <div className="h-16 rounded bg-ink/5 mt-4" />
             </div>
           ))}
         </div>

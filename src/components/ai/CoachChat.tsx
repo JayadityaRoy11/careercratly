@@ -59,7 +59,7 @@ export function CoachChat() {
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-label={open ? 'Close AI coach' : 'Open AI coach'}
-        className="fixed bottom-5 right-5 z-[60] size-14 rounded-full bg-gradient-to-br from-primary to-secondary text-bg grid place-items-center shadow-[0_0_30px_rgba(110,231,255,0.35)] cursor-pointer"
+        className="fixed bottom-5 right-5 z-[60] size-14 rounded-full bg-gradient-to-br from-primary to-secondary text-bg grid place-items-center shadow-[0_10px_28px_rgba(37,99,235,0.35)] cursor-pointer"
         whileHover={{ scale: 1.07 }}
         whileTap={{ scale: 0.95 }}
         initial={{ scale: 0 }}
@@ -105,7 +105,7 @@ export function CoachChat() {
                     <button
                       key={s}
                       onClick={() => void send(s)}
-                      className="block w-full text-left rounded-2xl border border-border px-3 py-2 hover:border-primary/50 hover:bg-white/5 transition cursor-pointer"
+                      className="block w-full text-left rounded-2xl border border-border px-3 py-2 hover:border-primary/50 hover:bg-ink/5 transition cursor-pointer"
                     >
                       {s}
                     </button>
@@ -123,7 +123,7 @@ export function CoachChat() {
                     className={
                       m.role === 'user'
                         ? 'max-w-[85%] rounded-2xl rounded-br-md bg-primary text-bg px-3 py-2'
-                        : 'max-w-[90%] rounded-2xl rounded-bl-md bg-white/5 px-3 py-2'
+                        : 'max-w-[90%] rounded-2xl rounded-bl-md bg-ink/5 px-3 py-2'
                     }
                   >
                     <RichText text={m.text} />

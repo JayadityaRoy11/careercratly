@@ -18,7 +18,7 @@ export function Cursor() {
   return (
     <div
       aria-hidden
-      className="pointer-events-none fixed z-[80] size-8 rounded-full border border-primary/50 mix-blend-difference hidden md:block"
+      className="pointer-events-none fixed z-[80] size-8 rounded-full border-2 border-primary/40 bg-primary/5 hidden md:block"
       style={{ left: pos.x - 16, top: pos.y - 16, transition: 'transform 80ms linear' }}
     />
   )

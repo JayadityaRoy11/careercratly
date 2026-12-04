@@ -74,7 +74,7 @@ export function AuthPage() {
             Save every resume version, track your match score over time and get coaching that remembers your progress.
           </p>
 
-          <div className="mt-6 grid grid-cols-2 rounded-full bg-white/5 p-1 text-sm relative" role="tablist">
+          <div className="mt-6 grid grid-cols-2 rounded-full bg-ink/5 p-1 text-sm relative" role="tablist">
             {(['login', 'signup'] as const).map((m) => (
               <button
                 key={m}

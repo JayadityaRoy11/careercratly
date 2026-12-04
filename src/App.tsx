@@ -24,7 +24,7 @@ export default function App() {
     <ErrorBoundary>
       <BrowserRouter>
         <Cursor />
-        <Toaster theme="dark" position="top-right" />
+        <Toaster theme="light" richColors position="top-right" />
         <Suspense fallback={<div className="min-h-screen grid place-items-center text-muted">Loading workspace…</div>}>
           <Routes>
             <Route element={<Layout />}>

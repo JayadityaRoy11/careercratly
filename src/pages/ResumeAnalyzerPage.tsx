@@ -188,14 +188,14 @@ export function ResumeAnalyzerPage() {
       {authEnabled && !user ? (
         <Link
           to="/login"
-          className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm hover:bg-primary/20 transition"
+          className="mt-5 flex w-fit items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-2 text-sm hover:bg-primary/20 transition"
         >
           <LogIn className="size-4" aria-hidden /> Log in to save resumes and track your score over time
         </Link>
       ) : null}
 
       {/* Mode switch */}
-      <div className="mt-8 inline-flex rounded-full bg-white/5 p-1 border border-border" role="tablist" aria-label="Analysis mode">
+      <div className="mt-8 inline-flex rounded-full bg-ink/5 p-1 border border-border" role="tablist" aria-label="Analysis mode">
         {(
           [
             { id: 'jd', label: 'Match a job description', icon: Briefcase },
@@ -374,7 +374,7 @@ function AnalysisCourses({ courses }: { courses: CourseRecommendResponse }) {
       <h3 className="font-display text-lg">Courses to close your must-have gaps</h3>
       <div className="mt-4 grid gap-3 md:grid-cols-2">
         {courses.recommendations.slice(0, 4).map((rec) => (
-          <div key={rec.skill} className="rounded-2xl bg-white/5 p-4">
+          <div key={rec.skill} className="rounded-2xl bg-ink/5 p-4">
             <p className="font-medium text-primary">{rec.skill}</p>
             <ul className="mt-2 space-y-1 text-sm">
               {rec.courses.slice(0, 2).map((c) => (

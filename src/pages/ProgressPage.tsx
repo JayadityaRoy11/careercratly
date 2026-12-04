@@ -137,7 +137,7 @@ export function ProgressPage() {
               <h2 className="font-display text-lg">Saved resumes</h2>
               <ul className="mt-3 space-y-2">
                 {resumes.map((r) => (
-                  <li key={r.id} className="flex items-center gap-3 rounded-2xl bg-white/5 px-3 py-2 text-sm">
+                  <li key={r.id} className="flex items-center gap-3 rounded-2xl bg-ink/5 px-3 py-2 text-sm">
                     <FileText className="size-4 text-primary shrink-0" aria-hidden />
                     <div className="flex-1 min-w-0">
                       <p className="truncate">{r.filename}</p>
@@ -229,14 +229,14 @@ function TrendChart({ rows }: { rows: SavedAnalysis[] }) {
       <svg viewBox={`0 0 ${w} ${h}`} className="w-full h-auto" role="img" aria-label="Score trend over time">
         <defs>
           <linearGradient id="trendFill" x1="0" x2="0" y1="0" y2="1">
-            <stop offset="0%" stopColor="#6ee7ff" stopOpacity="0.35" />
-            <stop offset="100%" stopColor="#6ee7ff" stopOpacity="0" />
+            <stop offset="0%" stopColor="#2563eb" stopOpacity="0.18" />
+            <stop offset="100%" stopColor="#2563eb" stopOpacity="0" />
           </linearGradient>
         </defs>
         {[0, 25, 50, 75, 100].map((g) => (
           <g key={g}>
-            <line x1={pad} x2={w - pad} y1={y(g)} y2={y(g)} stroke="rgba(255,255,255,0.06)" />
-            <text x={pad - 8} y={y(g) + 4} textAnchor="end" fontSize="10" fill="#8b93ab">
+            <line x1={pad} x2={w - pad} y1={y(g)} y2={y(g)} stroke="rgba(15,23,42,0.08)" />
+            <text x={pad - 8} y={y(g) + 4} textAnchor="end" fontSize="10" fill="#526077">
               {g}
             </text>
           </g>
@@ -245,7 +245,7 @@ function TrendChart({ rows }: { rows: SavedAnalysis[] }) {
         <motion.path
           d={path}
           fill="none"
-          stroke="#6ee7ff"
+          stroke="#2563eb"
           strokeWidth="2.5"
           strokeLinejoin="round"
           initial={{ pathLength: 0 }}
@@ -258,8 +258,8 @@ function TrendChart({ rows }: { rows: SavedAnalysis[] }) {
             cx={x(i)}
             cy={y(r.score)}
             r={hover === i ? 7 : 4.5}
-            fill={hover === i ? '#6ee7ff' : '#07080d'}
-            stroke="#6ee7ff"
+            fill={hover === i ? '#2563eb' : '#ffffff'}
+            stroke="#2563eb"
             strokeWidth="2"
             onMouseEnter={() => setHover(i)}
             onMouseLeave={() => setHover(null)}

@@ -40,7 +40,7 @@ export function ParticleField({ count = 90 }: { count?: number }) {
   return (
     <instancedMesh ref={mesh} args={[undefined, undefined, count]}>
       <sphereGeometry args={[1, count < 40 ? 6 : 8, count < 40 ? 6 : 8]} />
-      <meshBasicMaterial color="#6ee7ff" transparent opacity={0.45} />
+      <meshBasicMaterial color="#2563eb" transparent opacity={0.35} />
     </instancedMesh>
   )
 }

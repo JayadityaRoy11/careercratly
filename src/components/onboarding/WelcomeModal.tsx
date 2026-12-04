@@ -64,7 +64,7 @@ export function WelcomeModal() {
   const field = 'mt-1 w-full rounded-xl bg-bg border border-border px-3 py-2 min-h-11 text-foreground'
 
   return (
-    <div className="fixed inset-0 z-[100] grid place-items-center bg-black/70 backdrop-blur-sm p-4" role="presentation">
+    <div className="fixed inset-0 z-[100] grid place-items-center bg-ink/40 backdrop-blur-sm p-4" role="presentation">
       <div
         role="dialog"
         aria-modal="true"

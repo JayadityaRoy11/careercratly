@@ -52,7 +52,7 @@ export function AnalysisDashboard({
             type="button"
             onClick={() => setTab(item)}
             className={`shrink-0 rounded-full px-4 py-2 text-sm cursor-pointer min-h-11 ${
-              tab === item ? 'bg-primary text-bg' : 'bg-white/5 text-muted'
+              tab === item ? 'bg-primary text-bg' : 'bg-ink/5 text-muted'
             }`}
           >
             {t(`tab.${item}`)}
@@ -183,7 +183,7 @@ export function AnalysisDashboard({
             .map(([key, value]) => (
             <article key={key} className="glass rounded-2xl p-5">
               <p className="text-sm capitalize">{key.replaceAll('_', ' ')}</p>
-              <div className="h-2 rounded-full bg-white/10 mt-2 overflow-hidden">
+              <div className="h-2 rounded-full bg-ink/10 mt-2 overflow-hidden">
                 <div className="h-full bg-primary" style={{ width: `${value.score}%` }} />
               </div>
               <p className="text-primary text-sm mt-1">{value.score}%</p>

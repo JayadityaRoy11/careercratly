@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import { usePrefersReducedMotion } from '@/hooks/useMedia'
 
 function ringColor(value: number) {
-  if (value >= 75) return '#34d399'
-  if (value >= 55) return '#6ee7ff'
-  if (value >= 35) return '#fbbf24'
-  return '#f87171'
+  if (value >= 75) return '#059669'
+  if (value >= 55) return '#2563eb'
+  if (value >= 35) return '#d97706'
+  return '#dc2626'
 }
 
 export function ScoreRing({ value, label = 'Resume Match Score' }: { value: number; label?: string }) {
@@ -36,7 +36,7 @@ export function ScoreRing({ value, label = 'Resume Match Score' }: { value: numb
   return (
     <div className="relative grid place-items-center">
       <svg width="160" height="160" viewBox="0 0 140 140" aria-hidden>
-        <circle cx="70" cy="70" r={r} fill="none" stroke="rgba(255,255,255,0.08)" strokeWidth="10" />
+        <circle cx="70" cy="70" r={r} fill="none" stroke="rgba(15,23,42,0.08)" strokeWidth="10" />
         <circle
           cx="70"
           cy="70"
@@ -48,7 +48,7 @@ export function ScoreRing({ value, label = 'Resume Match Score' }: { value: numb
           strokeDashoffset={offset}
           strokeLinecap="round"
           transform="rotate(-90 70 70)"
-          style={{ filter: `drop-shadow(0 0 8px ${color}66)` }}
+          style={{ filter: `drop-shadow(0 2px 6px ${color}40)` }}
         />
       </svg>
       <div className="absolute text-center" role="img" aria-label={`${label}: ${value} out of 100`}>

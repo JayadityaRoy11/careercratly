@@ -13,13 +13,13 @@ export function HeroCanvas() {
   return (
     <Canvas
       className="h-full w-full"
-      camera={{ position: [0, 0, mobile ? 6.1 : 5.2], fov: mobile ? 48 : 42 }}
+      camera={{ position: [0, 0, mobile ? 7 : 6.4], fov: mobile ? 48 : 42 }}
       dpr={dpr}
       gl={{ antialias: !mobile, powerPreference: 'high-performance' }}
       frameloop={reduced ? 'demand' : 'always'}
     >
-      <color attach="background" args={['#07080d']} />
-      <ambientLight intensity={0.45} />
+      <color attach="background" args={['#eef3fb']} />
+      <ambientLight intensity={0.9} />
       <directionalLight position={[3, 4, 2]} intensity={1.1} />
       <Suspense fallback={null}>
         <CareerCore motionScale={reduced ? 0 : mobile ? 0.28 : tablet ? 0.55 : 1} />

@@ -27,7 +27,7 @@ function LanguageToggle({ className = '' }: { className?: string }) {
       onClick={() => setLang(lang === 'en' ? 'hi' : 'en')}
       aria-label={t('nav.languageAria')}
       className={cn(
-        'inline-flex items-center gap-1.5 rounded-full border border-border px-3 min-h-9 text-sm hover:bg-white/5 cursor-pointer',
+        'inline-flex items-center gap-1.5 rounded-full border border-border px-3 min-h-9 text-sm hover:bg-ink/5 cursor-pointer',
         className,
       )}
     >
@@ -109,7 +109,7 @@ export function Navbar() {
               {({ isActive }) => (
                 <>
                   {isActive ? (
-                    <motion.span layoutId="nav-active" className="absolute inset-0 rounded-full bg-white/8 border border-primary/30" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
+                    <motion.span layoutId="nav-active" className="absolute inset-0 rounded-full bg-ink/8 border border-primary/30" transition={{ type: 'spring', stiffness: 380, damping: 30 }} />
                   ) : null}
                   <span className={cn('relative', isActive && 'text-primary')}>
                     {link.to === '/alerts' ? <Bell className="inline size-3.5 mr-1 -mt-0.5" aria-hidden /> : null}
