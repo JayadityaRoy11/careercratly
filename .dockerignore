@@ -1,0 +1,23 @@
+# The Docker image runs the FastAPI backend only.
+.venv
+.git
+__pycache__
+*.pyc
+.pytest_cache
+.env
+*.db
+uploads
+tests/_test.sqlite3
+# frontend files are not needed in the API image
+node_modules
+dist
+src
+public
+index.html
+package.json
+package-lock.json
+vite.config.ts
+tsconfig*.json
+tailwind.config.js
+.oxlintrc.json
+*.zip

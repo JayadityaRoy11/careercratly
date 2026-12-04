@@ -1,0 +1,397 @@
+{
+  "Data Scientist": {
+    "easy": [
+      {
+        "id": "ds-e1",
+        "question": "What is the difference between supervised and unsupervised learning?",
+        "keywords": [
+          "label",
+          "classification",
+          "clustering",
+          "regression"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "ds-m1",
+        "question": "How do you detect and handle data leakage?",
+        "keywords": [
+          "train test split",
+          "target",
+          "feature",
+          "pipeline",
+          "cross-validation"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "ds-h1",
+        "question": "How would you evaluate a classifier on an imbalanced dataset?",
+        "keywords": [
+          "precision",
+          "recall",
+          "f1",
+          "auc",
+          "class weight"
+        ]
+      }
+    ]
+  },
+  "AI Engineer": {
+    "easy": [
+      {
+        "id": "ai-e1",
+        "question": "What is retrieval-augmented generation (RAG)?",
+        "keywords": [
+          "retrieve",
+          "documents",
+          "embedding",
+          "context",
+          "llm"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "ai-m1",
+        "question": "How would you reduce hallucinations in an LLM-backed product?",
+        "keywords": [
+          "grounding",
+          "rag",
+          "citations",
+          "evaluation",
+          "prompt"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "ai-h1",
+        "question": "Design an evaluation set for a customer-support RAG system.",
+        "keywords": [
+          "gold answers",
+          "faithfulness",
+          "latency",
+          "retrieval recall",
+          "human review"
+        ]
+      }
+    ]
+  },
+  "Data Analyst": {
+    "easy": [
+      {
+        "id": "da-e1",
+        "question": "What is the difference between INNER JOIN and LEFT JOIN?",
+        "keywords": [
+          "matching",
+          "null",
+          "left",
+          "inner",
+          "rows"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "da-m1",
+        "question": "How would you define a conversion funnel in SQL?",
+        "keywords": [
+          "cohort",
+          "window",
+          "count distinct",
+          "funnel",
+          "timestamp"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "da-h1",
+        "question": "How do you decide if an A/B test result is trustworthy?",
+        "keywords": [
+          "sample size",
+          "significance",
+          "novelty",
+          "srm",
+          "confidence"
+        ]
+      }
+    ]
+  },
+  "default": {
+    "easy": [
+      {
+        "id": "gen-e1",
+        "question": "Tell me about a project you are proud of and your role in it.",
+        "keywords": [
+          "project",
+          "impact",
+          "stack",
+          "owned",
+          "result"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "gen-m1",
+        "question": "How do you debug a production issue under time pressure?",
+        "keywords": [
+          "logs",
+          "reproduce",
+          "rollback",
+          "metrics",
+          "communication"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "gen-h1",
+        "question": "Describe a trade-off you made between speed of delivery and code quality.",
+        "keywords": [
+          "trade-off",
+          "debt",
+          "tests",
+          "deadline",
+          "refactor"
+        ]
+      }
+    ]
+  },
+  "Machine Learning Engineer": {
+    "easy": [
+      {
+        "id": "mle-e1",
+        "question": "What is the bias-variance trade-off?",
+        "keywords": [
+          "bias",
+          "variance",
+          "underfitting",
+          "overfitting",
+          "complexity"
+        ]
+      },
+      {
+        "id": "mle-e2",
+        "question": "Why do we split data into train, validation and test sets?",
+        "keywords": [
+          "train",
+          "validation",
+          "test",
+          "leakage",
+          "generalization"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "mle-m1",
+        "question": "How would you deploy a scikit-learn model as an API?",
+        "keywords": [
+          "pickle",
+          "joblib",
+          "fastapi",
+          "docker",
+          "endpoint",
+          "versioning"
+        ]
+      },
+      {
+        "id": "mle-m2",
+        "question": "How do you handle class imbalance in a fraud detection dataset?",
+        "keywords": [
+          "smote",
+          "class weights",
+          "precision",
+          "recall",
+          "f1",
+          "threshold"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "mle-h1",
+        "question": "How would you detect and respond to data drift in production?",
+        "keywords": [
+          "drift",
+          "monitoring",
+          "distribution",
+          "retrain",
+          "psi",
+          "alert"
+        ]
+      },
+      {
+        "id": "mle-h2",
+        "question": "Explain how batch normalization helps training of deep networks.",
+        "keywords": [
+          "normalize",
+          "mini-batch",
+          "internal covariate",
+          "learning rate",
+          "stability"
+        ]
+      }
+    ]
+  },
+  "Generative AI Engineer": {
+    "easy": [
+      {
+        "id": "gen-e1",
+        "question": "What is a token and why does context window size matter?",
+        "keywords": [
+          "token",
+          "context window",
+          "cost",
+          "truncation",
+          "prompt"
+        ]
+      },
+      {
+        "id": "gen-e2",
+        "question": "What is prompt engineering? Give two techniques.",
+        "keywords": [
+          "few-shot",
+          "chain of thought",
+          "system prompt",
+          "examples",
+          "instructions"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "gen-m1",
+        "question": "Explain how a RAG pipeline works end to end.",
+        "keywords": [
+          "chunking",
+          "embedding",
+          "vector",
+          "retrieval",
+          "context",
+          "generation"
+        ]
+      },
+      {
+        "id": "gen-m2",
+        "question": "When would you fine-tune an LLM instead of using RAG?",
+        "keywords": [
+          "style",
+          "format",
+          "domain",
+          "knowledge",
+          "lora",
+          "cost"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "gen-h1",
+        "question": "How would you evaluate and reduce hallucinations in an LLM app?",
+        "keywords": [
+          "grounding",
+          "citations",
+          "evaluation",
+          "faithfulness",
+          "guardrails",
+          "retrieval"
+        ]
+      },
+      {
+        "id": "gen-h2",
+        "question": "Design an agent that books meetings using tools. What can go wrong?",
+        "keywords": [
+          "tool calling",
+          "function",
+          "state",
+          "retries",
+          "validation",
+          "human in the loop"
+        ]
+      }
+    ]
+  },
+  "MLOps Engineer": {
+    "easy": [
+      {
+        "id": "ops-e1",
+        "question": "What problem does MLflow solve?",
+        "keywords": [
+          "experiment tracking",
+          "model registry",
+          "parameters",
+          "metrics",
+          "artifacts"
+        ]
+      },
+      {
+        "id": "ops-e2",
+        "question": "Why containerize an ML model with Docker?",
+        "keywords": [
+          "reproducible",
+          "dependencies",
+          "image",
+          "portable",
+          "environment"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "id": "ops-m1",
+        "question": "Describe a CI/CD pipeline for an ML model.",
+        "keywords": [
+          "tests",
+          "build",
+          "registry",
+          "deploy",
+          "github actions",
+          "validation"
+        ]
+      },
+      {
+        "id": "ops-m2",
+        "question": "How do you version data and models together?",
+        "keywords": [
+          "dvc",
+          "git",
+          "registry",
+          "hash",
+          "lineage"
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "ops-h1",
+        "question": "How would you roll out a new model version safely?",
+        "keywords": [
+          "canary",
+          "shadow",
+          "a/b",
+          "rollback",
+          "monitoring",
+          "metrics"
+        ]
+      },
+      {
+        "id": "ops-h2",
+        "question": "How would you scale model inference on Kubernetes?",
+        "keywords": [
+          "autoscaling",
+          "replicas",
+          "gpu",
+          "batching",
+          "latency",
+          "hpa"
+        ]
+      }
+    ]
+  }
+}

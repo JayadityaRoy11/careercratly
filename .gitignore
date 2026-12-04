@@ -17,15 +17,16 @@ Desktop.ini
 .env
 .env.local
 .env.*.local
-**/.env
-!**/.env.example
+!.env.example
+.python-version
 
-# --- Python ---
-**/__pycache__/
+# --- Python (backend: app/, tests/, legacy/) ---
+__pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
 .eggs/
+build/
 .venv/
 venv/
 .mypy_cache/
@@ -33,28 +34,25 @@ venv/
 .pytest_cache/
 .coverage
 htmlcov/
-*.log
 
-# --- Node / frontend ---
+# --- Node (frontend: src/, public/) ---
 node_modules/
-frontend/node_modules/
-frontend/dist/
-frontend/dist-ssr/
+dist/
+dist-ssr/
 *.local
+logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+lerna-debug.log*
 
 # --- Backend runtime / local data ---
-backend/.venv/
-backend/uploads/*
-!backend/uploads/.gitkeep
-backend/*.db
-backend/resume_portal.db
-backend/tests/_test.sqlite3
-backend/.pytest_cache/
-backend/legacy/**/__pycache__/
+uploads/*
+!uploads/.gitkeep
+*.db
+tests/_test.sqlite3
 
 # --- Playwright / local automation ---
 .playwright-mcp/

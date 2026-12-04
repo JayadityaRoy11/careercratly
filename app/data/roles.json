@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "data_analyst",
+    "name": "Data Analyst",
+    "required_skills": ["SQL", "Excel", "Python", "Statistics", "Data Visualization"],
+    "preferred_skills": ["Power BI", "Tableau", "Pandas", "EDA", "Storytelling with Data"],
+    "optional_skills": ["A/B Testing", "Looker", "BigQuery", "Hypothesis Testing"],
+    "recommended_certifications": [
+      "Google Data Analytics Professional Certificate (Coursera)",
+      "Microsoft PL-300: Power BI Data Analyst",
+      "NPTEL: Python for Data Science (IIT Madras)"
+    ],
+    "recommended_project_themes": [
+      "Sales / e-commerce dashboard in Power BI with an Indian retail dataset",
+      "SQL case study on a Kaggle dataset (e.g., Zomato or IPL)",
+      "End-to-end EDA report with business recommendations"
+    ]
+  },
+  {
+    "slug": "data_scientist",
+    "name": "Data Scientist",
+    "required_skills": ["Python", "SQL", "Machine Learning", "Pandas", "NumPy", "Statistics"],
+    "preferred_skills": ["scikit-learn", "Feature Engineering", "EDA", "Matplotlib", "XGBoost", "Hypothesis Testing"],
+    "optional_skills": ["Deep Learning", "Time Series", "Spark", "Streamlit", "PyTorch"],
+    "recommended_certifications": [
+      "IBM Data Science Professional Certificate (Coursera)",
+      "NPTEL: Introduction to Machine Learning (IIT Madras)",
+      "Kaggle Learn certificates (Pandas, Intro/Intermediate ML)"
+    ],
+    "recommended_project_themes": [
+      "End-to-end ML classification project",
+      "Churn or loan-default prediction deployed with Streamlit",
+      "Demand forecasting with time series on Indian market data"
+    ]
+  },
+  {
+    "slug": "machine_learning_engineer",
+    "name": "Machine Learning Engineer",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "scikit-learn", "Git", "SQL"],
+    "preferred_skills": ["PyTorch", "TensorFlow", "Docker", "FastAPI", "MLflow", "Model Deployment"],
+    "optional_skills": ["AWS", "Kubernetes", "ONNX", "Spark", "Computer Vision", "NLP"],
+    "recommended_certifications": [
+      "DeepLearning.AI Deep Learning Specialization",
+      "AWS Certified Machine Learning Engineer – Associate",
+      "Google Cloud Professional ML Engineer"
+    ],
+    "recommended_project_themes": [
+      "Train and serve a model behind a FastAPI endpoint with Docker",
+      "Image classifier with transfer learning and a live demo",
+      "Experiment tracking and model registry with MLflow"
+    ]
+  },
+  {
+    "slug": "ai_engineer",
+    "name": "AI Engineer",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "NLP", "LLMs", "Git"],
+    "preferred_skills": ["PyTorch", "Hugging Face", "LangChain", "RAG", "Vector Databases", "FastAPI"],
+    "optional_skills": ["Docker", "Computer Vision", "Transformer Models", "AWS", "Fine-tuning"],
+    "recommended_certifications": [
+      "DeepLearning.AI Generative AI with LLMs",
+      "Hugging Face LLM Course",
+      "Microsoft Azure AI Engineer Associate (AI-102)"
+    ],
+    "recommended_project_themes": [
+      "RAG chatbot over a document corpus",
+      "Fine-tuned BERT model for Hindi/English text classification",
+      "Multimodal app combining vision and language models"
+    ]
+  },
+  {
+    "slug": "generative_ai_engineer",
+    "name": "Generative AI Engineer",
+    "required_skills": ["Python", "LLMs", "Generative AI", "Prompt Engineering", "RAG", "LangChain"],
+    "preferred_skills": ["Vector Databases", "Hugging Face", "OpenAI API", "LangGraph", "FastAPI", "AI Agents"],
+    "optional_skills": ["Fine-tuning", "LlamaIndex", "Docker", "Streamlit", "FAISS"],
+    "recommended_certifications": [
+      "DeepLearning.AI Generative AI with LLMs",
+      "LangChain Academy: Introduction to LangGraph",
+      "Google Cloud Generative AI Leader"
+    ],
+    "recommended_project_themes": [
+      "RAG chatbot over a document corpus",
+      "Multi-agent workflow with LangGraph and tool calling",
+      "LLM app with evaluation and guardrails, deployed on Streamlit"
+    ]
+  },
+  {
+    "slug": "mlops_engineer",
+    "name": "MLOps Engineer",
+    "required_skills": ["Python", "MLOps", "Docker", "CI/CD", "Git", "Linux"],
+    "preferred_skills": ["Kubernetes", "MLflow", "Airflow", "AWS", "Model Deployment", "Terraform"],
+    "optional_skills": ["Kubeflow", "SageMaker", "Vertex AI", "Prometheus", "Grafana"],
+    "recommended_certifications": [
+      "AWS Certified Machine Learning Engineer – Associate",
+      "MLOps Zoomcamp (DataTalks.Club)",
+      "Certified Kubernetes Application Developer (CKAD)"
+    ],
+    "recommended_project_themes": [
+      "CI/CD pipeline that retrains and redeploys a model",
+      "Model monitoring with drift detection and Grafana dashboards",
+      "Airflow pipeline orchestrating training and batch scoring"
+    ]
+  }
+]

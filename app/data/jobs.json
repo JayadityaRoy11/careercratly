@@ -1,0 +1,373 @@
+[
+  {
+    "id": "demo-job-001",
+    "title": "Data Analyst Intern",
+    "company": "Saffron Data Labs (demo)",
+    "location": "Bengaluru, Karnataka",
+    "work_mode": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "internship",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Python"
+    ],
+    "salary": "₹15,000–25,000/month stipend",
+    "description": "DEMO LISTING. Data Analyst Intern role for freshers/early-career DS & AI candidates. Indicative pay: ₹15,000–25,000/month stipend. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://internshala.com/internships/keywords-data-analyst",
+    "posted_date": "2026-11-02"
+  },
+  {
+    "id": "demo-job-002",
+    "title": "Junior Data Analyst",
+    "company": "Indigo Insights (demo)",
+    "location": "Gurugram, Haryana",
+    "work_mode": "onsite",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Statistics"
+    ],
+    "salary": "₹4–6 LPA",
+    "description": "DEMO LISTING. Junior Data Analyst role for freshers/early-career DS & AI candidates. Indicative pay: ₹4–6 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/data-analyst-jobs",
+    "posted_date": "2026-11-03"
+  },
+  {
+    "id": "demo-job-003",
+    "title": "Business Intelligence Analyst",
+    "company": "Peacock AI (demo)",
+    "location": "Pune, Maharashtra",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Data Visualization",
+      "Excel"
+    ],
+    "salary": "₹5–8 LPA",
+    "description": "DEMO LISTING. Business Intelligence Analyst role for freshers/early-career DS & AI candidates. Indicative pay: ₹5–8 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/power-bi-developer-jobs",
+    "posted_date": "2026-11-04"
+  },
+  {
+    "id": "demo-job-004",
+    "title": "Data Science Intern",
+    "company": "Ganga Fintech (demo)",
+    "location": "Remote, India",
+    "work_mode": "remote",
+    "employment_type": "internship",
+    "experience_level": "internship",
+    "skills": [
+      "Python",
+      "Pandas",
+      "scikit-learn",
+      "Statistics"
+    ],
+    "salary": "₹20,000/month stipend",
+    "description": "DEMO LISTING. Data Science Intern role for freshers/early-career DS & AI candidates. Indicative pay: ₹20,000/month stipend. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://internshala.com/internships/keywords-data-science",
+    "posted_date": "2026-11-05"
+  },
+  {
+    "id": "demo-job-005",
+    "title": "Associate Data Scientist",
+    "company": "Banyan Retail Tech (demo)",
+    "location": "Hyderabad, Telangana",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "XGBoost",
+      "Statistics"
+    ],
+    "salary": "₹7–12 LPA",
+    "description": "DEMO LISTING. Associate Data Scientist role for freshers/early-career DS & AI candidates. Indicative pay: ₹7–12 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/data-scientist-jobs",
+    "posted_date": "2026-11-06"
+  },
+  {
+    "id": "demo-job-006",
+    "title": "Data Scientist – Credit Risk",
+    "company": "Lotus Health AI (demo)",
+    "location": "Mumbai, Maharashtra",
+    "work_mode": "onsite",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Feature Engineering",
+      "Statistics"
+    ],
+    "salary": "₹12–20 LPA",
+    "description": "DEMO LISTING. Data Scientist – Credit Risk role for freshers/early-career DS & AI candidates. Indicative pay: ₹12–20 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/data-scientist-jobs",
+    "posted_date": "2026-11-07"
+  },
+  {
+    "id": "demo-job-007",
+    "title": "Data Scientist – Forecasting",
+    "company": "Monsoon Labs (demo)",
+    "location": "Chennai, Tamil Nadu",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "Time Series",
+      "Pandas",
+      "SQL"
+    ],
+    "salary": "₹8–14 LPA",
+    "description": "DEMO LISTING. Data Scientist – Forecasting role for freshers/early-career DS & AI candidates. Indicative pay: ₹8–14 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/data-scientist-jobs",
+    "posted_date": "2026-11-08"
+  },
+  {
+    "id": "demo-job-008",
+    "title": "Machine Learning Intern",
+    "company": "Northwind Analytics (demo)",
+    "location": "Bengaluru, Karnataka",
+    "work_mode": "onsite",
+    "employment_type": "internship",
+    "experience_level": "internship",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "PyTorch",
+      "Git"
+    ],
+    "salary": "₹30,000/month stipend",
+    "description": "DEMO LISTING. Machine Learning Intern role for freshers/early-career DS & AI candidates. Indicative pay: ₹30,000/month stipend. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://internshala.com/internships/keywords-machine-learning",
+    "posted_date": "2026-11-09"
+  },
+  {
+    "id": "demo-job-009",
+    "title": "Machine Learning Engineer",
+    "company": "Saffron Data Labs (demo)",
+    "location": "Noida, Uttar Pradesh",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Docker",
+      "FastAPI",
+      "MLflow"
+    ],
+    "salary": "₹10–18 LPA",
+    "description": "DEMO LISTING. Machine Learning Engineer role for freshers/early-career DS & AI candidates. Indicative pay: ₹10–18 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/machine-learning-engineer-jobs",
+    "posted_date": "2026-11-10"
+  },
+  {
+    "id": "demo-job-010",
+    "title": "Computer Vision Engineer",
+    "company": "Indigo Insights (demo)",
+    "location": "Bengaluru, Karnataka",
+    "work_mode": "onsite",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "PyTorch",
+      "Deep Learning"
+    ],
+    "salary": "₹14–24 LPA",
+    "description": "DEMO LISTING. Computer Vision Engineer role for freshers/early-career DS & AI candidates. Indicative pay: ₹14–24 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/computer-vision-jobs",
+    "posted_date": "2026-11-11"
+  },
+  {
+    "id": "demo-job-011",
+    "title": "NLP Engineer",
+    "company": "Peacock AI (demo)",
+    "location": "Pune, Maharashtra",
+    "work_mode": "remote",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "NLP",
+      "Hugging Face",
+      "Transformer Models"
+    ],
+    "salary": "₹9–16 LPA",
+    "description": "DEMO LISTING. NLP Engineer role for freshers/early-career DS & AI candidates. Indicative pay: ₹9–16 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/nlp-jobs",
+    "posted_date": "2026-11-12"
+  },
+  {
+    "id": "demo-job-012",
+    "title": "AI Engineer – LLM Applications",
+    "company": "Ganga Fintech (demo)",
+    "location": "Bengaluru, Karnataka",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "Vector Databases"
+    ],
+    "salary": "₹12–22 LPA",
+    "description": "DEMO LISTING. AI Engineer – LLM Applications role for freshers/early-career DS & AI candidates. Indicative pay: ₹12–22 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/ai-engineer-jobs",
+    "posted_date": "2026-11-13"
+  },
+  {
+    "id": "demo-job-013",
+    "title": "Generative AI Intern",
+    "company": "Banyan Retail Tech (demo)",
+    "location": "Remote, India",
+    "work_mode": "remote",
+    "employment_type": "internship",
+    "experience_level": "internship",
+    "skills": [
+      "Python",
+      "Generative AI",
+      "Prompt Engineering",
+      "LangChain"
+    ],
+    "salary": "₹25,000/month stipend",
+    "description": "DEMO LISTING. Generative AI Intern role for freshers/early-career DS & AI candidates. Indicative pay: ₹25,000/month stipend. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://internshala.com/internships/keywords-generative-ai",
+    "posted_date": "2026-11-14"
+  },
+  {
+    "id": "demo-job-014",
+    "title": "Generative AI Engineer",
+    "company": "Lotus Health AI (demo)",
+    "location": "Hyderabad, Telangana",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "skills": [
+      "Python",
+      "LLMs",
+      "RAG",
+      "LangGraph",
+      "AI Agents",
+      "FastAPI"
+    ],
+    "salary": "₹18–30 LPA",
+    "description": "DEMO LISTING. Generative AI Engineer role for freshers/early-career DS & AI candidates. Indicative pay: ₹18–30 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/generative-ai-jobs",
+    "posted_date": "2026-11-15"
+  },
+  {
+    "id": "demo-job-015",
+    "title": "MLOps Engineer",
+    "company": "Monsoon Labs (demo)",
+    "location": "Pune, Maharashtra",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "mid",
+    "skills": [
+      "Python",
+      "MLOps",
+      "Docker",
+      "Kubernetes",
+      "CI/CD",
+      "AWS"
+    ],
+    "salary": "₹14–25 LPA",
+    "description": "DEMO LISTING. MLOps Engineer role for freshers/early-career DS & AI candidates. Indicative pay: ₹14–25 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/mlops-jobs",
+    "posted_date": "2026-11-16"
+  },
+  {
+    "id": "demo-job-016",
+    "title": "Junior MLOps Engineer",
+    "company": "Northwind Analytics (demo)",
+    "location": "Kolkata, West Bengal",
+    "work_mode": "onsite",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "Docker",
+      "Git",
+      "Linux",
+      "MLflow"
+    ],
+    "salary": "₹6–10 LPA",
+    "description": "DEMO LISTING. Junior MLOps Engineer role for freshers/early-career DS & AI candidates. Indicative pay: ₹6–10 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/mlops-jobs",
+    "posted_date": "2026-11-17"
+  },
+  {
+    "id": "demo-job-017",
+    "title": "Data Engineer (Analytics)",
+    "company": "Saffron Data Labs (demo)",
+    "location": "Delhi NCR",
+    "work_mode": "hybrid",
+    "employment_type": "full_time",
+    "experience_level": "entry",
+    "skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "Spark",
+      "ETL"
+    ],
+    "salary": "₹8–15 LPA",
+    "description": "DEMO LISTING. Data Engineer (Analytics) role for freshers/early-career DS & AI candidates. Indicative pay: ₹8–15 LPA. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://www.naukri.com/data-engineer-jobs",
+    "posted_date": "2026-11-18"
+  },
+  {
+    "id": "demo-job-018",
+    "title": "Research Assistant – AI/ML (Campus)",
+    "company": "Indigo Insights (demo)",
+    "location": "Chennai, Tamil Nadu",
+    "work_mode": "onsite",
+    "employment_type": "part_time",
+    "experience_level": "internship",
+    "skills": [
+      "Python",
+      "Deep Learning",
+      "PyTorch",
+      "Statistics"
+    ],
+    "salary": "Stipend as per institute norms",
+    "description": "DEMO LISTING. Research Assistant – AI/ML (Campus) role for freshers/early-career DS & AI candidates. Indicative pay: Stipend as per institute norms. Not a live vacancy — use 'View similar jobs' to search live listings.",
+    "source": "mock",
+    "external_url": "https://internshala.com/internships/keywords-research-associate-machine-learning",
+    "posted_date": "2026-11-19"
+  }
+]

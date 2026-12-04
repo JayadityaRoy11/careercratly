@@ -1,6 +1,8 @@
 # CareerCratly.AI
 
-Academic full-stack prototype for **resume intelligence**, **role alignment**, **job discovery** (demo + optional authorized providers), **learning recommendations**, and **interview practice**.
+Career workspace built for **Data Science & AI/ML students in India**: resume checks tuned to Indian recruiters, DS/AI job discovery across Indian portals, multi-platform learning recommendations, personalised email alerts, English/हिंदी UI, and interview practice.
+
+**Target roles:** Data Analyst · Data Scientist · Machine Learning Engineer · AI Engineer · Generative AI Engineer · MLOps Engineer
 
 > Transparent scoring. No accounts. No scraping of LinkedIn or Naukri. Demo jobs are labeled and are not live vacancies.
 
@@ -33,6 +35,11 @@ Students and early-career professionals often cannot see *why* a resume matches 
 | Learning | Course catalog + project/research links |
 | Interview prep | Role/difficulty questions + keyword/structure scoring |
 | Frontend | Responsive React SPA, adaptive 3D hero, tabbed analysis dashboard |
+| India ATS check | 10 transparent checks: +91 mobile, GitHub/LinkedIn/Kaggle, CGPA/percentage, internships, NPTEL/Coursera/cloud certs, quantified ML metrics, hackathons, summary, 1–2 page length, no DOB/marital status/declaration. Worth 15% of the score |
+| Indian job portals | One-click searches on Naukri, Internshala, LinkedIn, Indeed India, foundit, Instahyre, Wellfound, Cutshort, Google Jobs (deep links, no scraping) + optional live **Adzuna India** API |
+| Learning | ~90 curated DS/AI courses from 30 providers (Udemy, Great Learning, NPTEL, Coursera, Kaggle, DeepLearning.AI, Hugging Face, fast.ai, Simplilearn, upGrad, CampusX/Krish Naik Hindi…) + search links on Udemy/Coursera/Great Learning/edX/NPTEL/YouTube-Hindi |
+| Alerts | First-visit sign-up (name, email, +91 mobile, explicit consent). After resume analysis an alert with matched jobs, portal searches, courses and a resume tip is sent automatically, then every `NOTIFY_INTERVAL_HOURS`. Email via SMTP; without SMTP alerts are shown in-app (preview). Unsubscribe deletes all stored data |
+| Language | English / हिंदी toggle for the UI (backend analysis text stays English) |
 
 ---
 
@@ -70,13 +77,13 @@ flowchart TB
 
 ## Technology stack
 
-### Frontend (`frontend/`)
+### Frontend (`src/`, `public/`, `index.html`)
 - React 19, TypeScript, Vite 8  
 - React Router 7, Zustand, Axios  
 - Tailwind CSS 4, Motion, Lenis  
 - Three.js + React Three Fiber (hero)
 
-### Backend (`backend/`)
+### Backend (`app/`, `tests/`)
 - Python 3.11+, FastAPI, Uvicorn  
 - pdfplumber, python-docx  
 - spaCy, scikit-learn  
@@ -87,42 +94,48 @@ flowchart TB
 
 ## Project structure
 
+Frontend and backend live side by side in one folder. Each tool only looks at its own files:
+Vite/TypeScript use `src/`, Python/pytest use `app/` and `tests/`, and a single `.env` configures both.
+
 ```
-.
-├── README.md                 # This file
+project/
+├── README.md
+├── .env.example              # one env file for both apps (copy to .env)
 ├── .gitignore
-├── docs/
-│   └── PROJECT_REPORT.md     # Detailed academic report
-├── scripts/
-│   └── generate_report_pdf.py
-├── frontend/
-│   ├── .env.example
-│   ├── package.json
-│   ├── index.html
-│   └── src/
-│       ├── App.tsx
-│       ├── pages/            # Landing, Resume, Jobs, Interview, About
-│       ├── components/       # 3D, resume dashboard, layout, UI
-│       ├── services/         # resume.ts, jobs.ts
-│       ├── lib/api.ts
-│       ├── store/
-│       └── types/
-└── backend/
-    ├── .env.example
-    ├── requirements.txt
-    ├── app/
-    │   ├── main.py
-    │   ├── api/              # Active HTTP routes
-    │   ├── core/
-    │   ├── schemas/
-    │   ├── models/           # Lightweight domain enums/models
-    │   ├── services/         # Parse, ATS, intelligence, matching
-    │   ├── providers/        # Jobs / courses / research adapters
-    │   └── data/             # skills, roles, jobs, courses, …
-    ├── tests/
-    ├── legacy/               # Unwired auth/DB experiment (not active)
-    └── uploads/              # Local uploads (gitignored contents)
+│
+├── src/                      # ── FRONTEND (React + TypeScript) ──
+│   ├── App.tsx, main.tsx
+│   ├── pages/                # Landing, Resume, Jobs, Interview, Alerts, About
+│   ├── components/           # 3D, resume dashboard, onboarding, layout, UI
+│   ├── i18n/                 # English / Hindi strings
+│   ├── services/, lib/api.ts # API client
+│   ├── store/                # Zustand (session, prefs)
+│   ├── data/                 # roles, locations, providers
+│   └── types/
+├── public/                   # static assets
+├── index.html
+├── package.json, package-lock.json
+├── vite.config.ts, tsconfig*.json, tailwind.config.js, .oxlintrc.json
+│
+├── app/                      # ── BACKEND (FastAPI) ──
+│   ├── main.py
+│   ├── api/                  # HTTP routes (resume, jobs, courses, subscribers, …)
+│   ├── core/                 # config, errors, middleware
+│   ├── schemas/, models/
+│   ├── services/             # parsing, ATS + India checks, portals, alerts
+│   ├── providers/            # jobs (mock, Adzuna, Naukri, LinkedIn), courses, research
+│   └── data/                 # skills, roles, jobs, courses, interview JSON
+├── tests/                    # pytest suite
+├── legacy/                   # unwired auth/DB experiment (not active)
+├── uploads/                  # local resume uploads (gitignored)
+├── requirements.txt, requirements-dev.txt, pyproject.toml, pytest.ini
+├── Dockerfile, docker-compose.yml, .dockerignore   # API image
+│
+└── scripts/
+    └── generate_report_pdf.py
 ```
+
+Generated / local-only (gitignored): `.venv/`, `node_modules/`, `dist/`, `*.db`, `.env`.
 
 ---
 
@@ -137,31 +150,28 @@ flowchart TB
 
 ## Installation
 
-### 1. Backend
+Run everything from the project folder.
 
 ```powershell
-cd backend
+# Backend (Python)
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+
+# Frontend (Node)
+npm install
+
+# One env file for both
 copy .env.example .env
 ```
 
 > spaCy may download a small model on first skill-extractor use depending on your environment. If extraction fails on first run, follow the spaCy error message to install the required package.
 
-### 2. Frontend
-
-```powershell
-cd frontend
-npm install
-copy .env.example .env
-```
-
 ---
 
 ## Environment variables
 
-### Frontend — `frontend/.env.example`
+### Frontend values in `.env`
 
 | Variable | Description |
 |----------|-------------|
@@ -169,7 +179,7 @@ copy .env.example .env
 
 Only non-secret values belong in `VITE_*` (they are exposed to the browser).
 
-### Backend — `backend/.env.example`
+### Backend values in `.env`
 
 | Variable | Description |
 |----------|-------------|
@@ -180,6 +190,11 @@ Only non-secret values belong in `VITE_*` (they are exposed to the browser).
 | `JOB_PROVIDER` / `COURSE_PROVIDER` / `PROJECT_PROVIDER` | Provider selection |
 | `LINKEDIN_*` | Partner credentials (job **search** still unavailable publicly) |
 | `NAUKRI_API_KEY` / `NAUKRI_API_URL` | Optional official feed only |
+| `ADZUNA_APP_ID` / `ADZUNA_APP_KEY` | Free key from developer.adzuna.com for live India listings |
+| `DATABASE_PATH` | SQLite file for subscribers + alert history (`careercratly.db`) |
+| `SMTP_HOST` / `SMTP_PORT` / `SMTP_USER` / `SMTP_PASSWORD` / `SMTP_FROM` | Email delivery. Gmail: `smtp.gmail.com`, port 587, an App Password. Empty = preview mode |
+| `NOTIFY_INTERVAL_HOURS` / `NOTIFY_SCHEDULER_ENABLED` | Alert frequency and background scheduler switch |
+| `PUBLIC_APP_URL` | Frontend URL used in unsubscribe links |
 
 Copy examples to `.env` locally. **Never commit `.env` files.**
 
@@ -187,23 +202,21 @@ Copy examples to `.env` locally. **Never commit `.env` files.**
 
 ## Run (development)
 
-Use **two terminals**.
+Use **two terminals**, both in the project folder.
 
 ### Terminal 1 — API
 
 ```powershell
-cd backend
 .\.venv\Scripts\Activate.ps1
-uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+uvicorn app.main:app --reload --reload-dir app --host 127.0.0.1 --port 8000
 ```
 
-- API: http://127.0.0.1:8000  
-- Swagger: http://127.0.0.1:8000/docs  
+- API: http://127.0.0.1:8000
+- Swagger: http://127.0.0.1:8000/docs
 
 ### Terminal 2 — UI
 
 ```powershell
-cd frontend
 npm run dev
 ```
 
@@ -212,7 +225,6 @@ npm run dev
 ### Docker (API only)
 
 ```powershell
-cd backend
 docker compose up --build
 ```
 
@@ -233,6 +245,12 @@ docker compose up --build
 | GET | `/api/projects/resources` | Project/research links |
 | GET | `/api/interview/questions` | Question bank |
 | POST | `/api/interview/evaluate` | Score a text answer |
+| GET | `/api/jobs/portals` | Search links for Indian job portals |
+| POST | `/api/subscribers` | Sign up (name, email, phone, consent) |
+| PATCH | `/api/subscribers/{id}/profile` | Save role/skills/gaps for personalisation |
+| POST | `/api/subscribers/{id}/notify` | Build and send an alert now |
+| GET | `/api/subscribers/{id}/notifications` | Alert history |
+| DELETE | `/api/subscribers/{id}` | Unsubscribe and delete data |
 
 Interactive docs: `/docs`.
 
@@ -242,11 +260,9 @@ Interactive docs: `/docs`.
 
 ```powershell
 # Backend
-cd backend
 pytest -q
 
 # Frontend
-cd frontend
 npm run lint
 npm run build
 ```
@@ -255,8 +271,9 @@ npm run build
 
 ## Security considerations
 
-- No user accounts in the active prototype path  
-- Uploaded files stay under `backend/uploads/` and are not publicly served as static files  
+- No passwords. A subscriber's random UUID (kept in the browser) is their access key to the alerts page; treat it as a prototype-level control
+- Personal data (name, email, phone) is collected only with explicit consent and can be deleted from **My Alerts** (in the spirit of India's DPDP Act 2023)  
+- Uploaded files stay under `uploads/` and are not publicly served as static files  
 - Provider API keys must remain server-side  
 - Job adapters do **not** scrape LinkedIn/Naukri or bypass ToS  
 - External job links use `noopener noreferrer`  
@@ -271,7 +288,7 @@ npm run build
 - Naukri is live only with an approved feed URL + key  
 - Demo jobs are static JSON  
 - Scoring is explainable/heuristic, not a commercial ATS  
-- `backend/legacy/` is historical and unwired  
+- `legacy/` is historical and unwired  
 
 ---
 
